@@ -26,7 +26,7 @@ from openpyxl.formatting.rule import FormulaRule
 from openpyxl.styles import PatternFill, Font
 
 # --- Dataset bulk EUDAMED -------------------------------------------------------
-DATASET_URL = "https://api.datalake.sante.service.ec.europa.eu/eudamedudi-full"
+DATASET_URL = "https://api.datalake.sante.service.ec.europa.eu/eudamed-udi-full"
 DATASET_PARAMS = {"format": "csv", "api-version": "v1.0"}
 CARTELLA_DATI = "dati_eudamed"
 NOME_DATASET = "eudamed-udi-full.csv.gz"
